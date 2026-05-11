@@ -1,4 +1,4 @@
 /secret.json
 bin/
-/bin/
 obj/
+.gitignore
