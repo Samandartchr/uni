@@ -1,7 +1,0 @@
-.git
-.gitignore
-.vs/
-bin/
-obj/
-*.user
-README.md
